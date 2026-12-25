@@ -1,0 +1,60 @@
+{
+  "WBUI2": {
+    "settings": {
+      "openbutton": 0,
+      "hideicon": true,
+      "hideiconafter": 60,
+      "iconurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/icone.png",
+      "disableicontext": false,
+      "iconposition": 0,
+      "icontextcolor": 0,
+      "openonstart": true,
+      "openonstartonlynewplayers": true,
+      "updateinterval": 12
+    },
+    "tabs": [
+      {
+        "layout": 1,
+        "buttontext": "Início",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/inicio.jpg",
+        "content": [{ "title": "", "text": "" }]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Taxas",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/taxas.jpg",
+        "content": [{ "title": "", "text": "" }]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Kit Iniciante",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/kit.jpg",
+        "content": [{ "title": "", "text": "" }]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Loja",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/loja.jpg?v=2",
+        "content": [{ "title": "", "text": "" }]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Regras",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/regras.jpg",
+        "content": [{ "title": "", "text": "" }]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Discord",
+        "imageurl": "https://raw.githubusercontent.com/GoldZera/nexus-menu/main/discord.jpg?v=2",
+        "content": [{ "title": "", "text": "" }]
+      }
+    ],
+    "links": [
+      { "text": "Entrar no Discord", "url": "https://discord.gg/aJaREqK8Ux" },
+      { "text": "Abrir site e loja", "url": "https://nexusascended.discloud.dev" },
+      { "text": "Ler todas as regras", "url": "https://nexus-brasil-regras.netlify.app" }
+    ],
+    "version": 2
+  }
+}
